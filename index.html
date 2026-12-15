@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Connexion — Arvida</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./config.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <main>
+    <p class="brand">ARVIDA · CASSANDRA</p>
+    <h1 id="title">Connexion à votre box</h1>
+    <p id="status" role="status" aria-live="polite">Préparation de la connexion…</p>
+    <section id="identity" hidden>
+      <p id="email"></p>
+      <p id="question"></p>
+      <form id="mcp-form">
+        <label for="mcp-code">Code MCP fourni par Arvida</label>
+        <input id="mcp-code" type="password" required maxlength="256" autocomplete="off" spellcheck="false">
+        <button id="submit" type="submit">Continuer</button>
+      </form>
+      <p class="hint">Aucun code d’authentification ne vous est envoyé par email.</p>
+    </section>
+    <noscript>Activez JavaScript pour vous connecter à votre box.</noscript>
+  </main>
+</body>
+</html>
